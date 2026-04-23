@@ -1,0 +1,36 @@
+body {
+    background-color: #152d49; 
+    font-family: Arial, sans-serif;
+
+}
+h1 {
+
+    color: #5d82fa; /* Cor do texto*/
+    text-align: center; /* Centraliza o título*/
+    text-shadow: 0px 0px 10px #597391; /*Efeito brilho neon*/
+}
+p {
+color: #8fc9ff;
+font-size: 16px;
+text-align: justify;
+width: 60%;
+margin: 20px auto;
+}
+
+a{
+
+text-align: center;
+color: #597391;
+display: block;
+margin: 20px auto;
+
+}
+
+img {
+
+height: auto;
+width: 35%;
+max-width: 400px;
+display: block;
+margin: 20px auto;
+}
